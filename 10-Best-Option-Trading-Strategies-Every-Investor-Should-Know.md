@@ -13,7 +13,7 @@ In essence, option trading strategies are about balancing risk and reward. They 
 
 
 
-While options trading can open the door to exciting opportunities, it’s important to understand that it also carries certain risks. Firstly, options are time-sensitive investments. An options contract has an expiration date, and the value of the option can erode rapidly as this date approaches, especially if the underlying stock price isn’t moving in the anticipated direction. This decay of an option’s value with time is known as ‘time decay’.
+While options  can open the door to exciting opportunities, it’s important to understand that it also carries certain risks. Firstly, options are time-sensitive investments. An options contract has an expiration date, and the value of the option can erode rapidly as this date approaches, especially if the underlying stock price isn’t moving in the anticipated direction. This decay of an option’s value with time is known as ‘time decay’.
 
 Another risk stems from the leverage that options provide. While leverage can magnify profits, it can also amplify losses. Therefore, it’s crucial to manage your risk exposure when trading options. Also, some complex option strategies involve multiple transactions, which can add up to significant commission fees, potentially eating into your profits.
 
